@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wordbrew — The Compound Cauldron</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="hud"></header>
+  <main id="board"></main>
+  <aside id="help" aria-label="How to play">
+    <div class="help-card">
+      <h2>How to play</h2>
+      <p><strong>The twist:</strong> every English compound word is two small words stuck together — SUN + FLOWER = SUNFLOWER. Your cauldron only accepts real ones.</p>
+      <ol>
+        <li>Click two root tiles on the shelf (or press <kbd>1</kbd>–<kbd>9</kbd>, <kbd>0</kbd>, <kbd>A</kbd>, <kbd>B</kbd>).</li>
+        <li>Press <strong>BREW IT!</strong> (or <kbd>Enter</kbd>). A real compound word bubbles up into the Recipe Book and scores points.</li>
+        <li>A pair that makes no word <strong>FIZZLES</strong>: your combo breaks and a spark goes out.</li>
+        <li>Brew <strong>12 words</strong> to fill the Recipe Book and win — before the 3:00 clock runs out or all 5 sparks die.</li>
+        <li>Golden ★ roots score double. Streaks earn a combo bonus. <kbd>R</kbd> reshuffles the shelf (3 per game).</li>
+      </ol>
+      <button class="btn" data-action="help">Got it — back to the pot</button>
+    </div>
+  </aside>
+  <footer id="foot">
+    <span>Wordbrew — the Compound Cauldron · a word game about the words inside words</span>
+    <button class="btn small ghost" data-action="help">How to play (H)</button>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
